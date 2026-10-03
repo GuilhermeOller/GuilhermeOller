@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Guilherme Oller e sou desenvolvedor Full Stack, apaixonado por criar soluções eficientes e funcionais. Trabalho com tecnologias modernas para desenvolver aplicações robustas, escaláveis e seguras. Tenho experiência em ASP.NET, .NET 8.0, C#, JavaScript, HTML, CSS e SQL.
+Me chamo Guilherme Oller e sou desenvolvedor Full Stack, apaixonado por criar soluções eficientes e funcionais. Trabalho com tecnologias modernas para desenvolver aplicações robustas, escaláveis e seguras. Tenho experiência em ASP.NET, .NET 11.0, C#, JavaScript, HTML, CSS e SQL.
 
 ---
 
